@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CarePlus Medical — Contact Us</title>
+  <link rel="stylesheet" href="src/style.css">
+</head>
+
+<body class="bg-stone-50 text-green-950">
+
+  <!-- HEADER -->
+  <header class="max-w-7xl mx-auto px-6 py-5">
+
+    <nav class="flex flex-wrap items-center justify-between gap-5 bg-white rounded-2xl px-6 py-4 shadow-md">
+
+      <div>
+        <h2 class="text-2xl font-bold text-green-900">CAREPLUS</h2>
+        <p class="text-xs tracking-widest text-green-700">MEDICAL CENTER</p>
+      </div>
+
+      <div class="flex flex-wrap gap-5 text-sm font-semibold">
+        <a href="/home.html" class="hover:text-green-600">Home</a>
+        <a href="/about.html" class="hover:text-green-600">About</a>
+        <a href="/services.html" class="hover:text-green-600">Services</a>
+        <a href="/departments.html" class="hover:text-green-600">Departments</a>
+        <a href="/doctors.html" class="hover:text-green-600">Doctors</a>
+        <a href="/contact.html" class="text-green-700 underline">Contact</a>
+      </div>
+
+      <a href="#booking-form" style="background-color: #15803d; color: #ffffff;"
+        class="bg-green-700 text-white text-sm font-bold tracking-wide px-5 py-3 rounded-xl shadow-sm hover:bg-green-800">
+        Book Appointment
+      </a>
+
+    </nav>
+
+    <!-- HERO SECTION -->
+    <section class="mt-6 rounded-3xl overflow-hidden">
+
+      <div class="relative">
+
+        <img src="public/reception center.jpg" alt="Modern hospital reception area" class="w-full h-80 object-cover">
+
+        <div class="absolute inset-0 bg-black/50 flex flex-col justify-center items-center px-8 text-white text-center">
+
+          <p class="text-sm font-semibold tracking-widest mb-2">
+            GET IN TOUCH
+          </p>
+
+          <h1 class="text-4xl font-bold">
+            Contact &amp; Appointments
+          </h1>
+
+        </div>
+
+      </div>
+
+    </section>
+
+  </header>
+
+  <!-- MAIN CONTENT -->
+  <main class="max-w-7xl mx-auto px-6 py-10 space-y-10">
+
+    <!-- TOP 3 CONTACT INFO CARDS -->
+    <section class="grid grid-cols-1 md:grid-cols-3 gap-6 text-center">
+
+      <div class="bg-white rounded-2xl shadow-md p-6 border-t-4 border-green-700">
+        <h3 class="text-lg font-bold text-green-900">Our Location</h3>
+        <p class="text-gray-600 text-sm mt-2">
+          Kairaba Avenue, Kotu<br>Serrekunda, The Gambia
+        </p>
+      </div>
+
+      <div class="bg-white rounded-2xl shadow-md p-6 border-t-4 border-green-700">
+        <h3 class="text-lg font-bold text-green-900">Phone &amp; Emergency</h3>
+        <p class="text-gray-600 text-sm mt-2">
+          Main Desk: +220 439 1200<br>24/7 Emergency: +220 439 0000
+        </p>
+      </div>
+
+      <div class="bg-white rounded-2xl shadow-md p-6 border-t-4 border-green-700">
+        <h3 class="text-lg font-bold text-green-900">Email &amp; Hours</h3>
+        <p class="text-gray-600 text-sm mt-2">
+          care@careplusmedical.gm<br>Mon – Sun: Open 24 Hours
+        </p>
+      </div>
+
+    </section>
+
+    <!-- APPOINTMENT BOOKING SECTION -->
+    <section id="booking-form" class="bg-white rounded-2xl shadow-md p-6">
+
+      <h2 class="text-2xl font-bold text-green-900 mb-2">
+        Book Your Appointment
+      </h2>
+      <p class="text-gray-600 text-sm mb-5">
+        Choose your department, specialist, and preferred visit date.
+      </p>
+
+      <form class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+
+        <div>
+          <label for="department" class="font-semibold text-sm block mb-2">Department</label>
+          <select id="department" class="w-full border border-green-300 rounded-xl p-3 bg-white text-green-950">
+            <option>Select Department</option>
+            <option>Emergency Care</option>
+            <option>Pediatrics</option>
+            <option>Cardiology</option>
+            <option>General Medicine</option>
+            <option>Maternity Care</option>
+            <option>Dental Clinic</option>
+          </select>
+        </div>
+
+        <div>
+          <label for="doctor" class="font-semibold text-sm block mb-2">Doctor</label>
+          <select id="doctor" class="w-full border border-green-300 rounded-xl p-3 bg-white text-green-950">
+            <option>Select Doctor</option>
+            <option>Dr. Hannah</option>
+            <option>Dr. Lamin Touray</option>
+            <option>Dr. Anna</option>
+            <option>Dr. Musa Sillah</option>
+            <option>Dr. Mariama Sowe</option>
+            <option>Dr. ousman Bah</option>
+          </select>
+        </div>
+
+        <div>
+          <label for="date" class="font-semibold text-sm block mb-2">Preferred Date</label>
+          <input id="date" type="date" class="w-full border border-green-300 rounded-xl p-3 bg-white text-green-950">
+        </div>
+
+        <div class="flex items-end">
+          <button type="submit" style="background-color: #15803d; color: #ffffff;"
+            class="w-full bg-green-700 text-white text-sm font-bold tracking-wide rounded-xl p-3 shadow-sm hover:bg-green-800 cursor-pointer">
+            Book Appointment
+          </button>
+        </div>
+
+      </form>
+
+    </section>
+
+    <!-- CONTACT FORM & VISITING HOURS -->
+    <section class="grid grid-cols-1 md:grid-cols-2 gap-8 items-start">
+
+      <!-- LEFT: SEND A MESSAGE FORM -->
+      <div class="bg-white rounded-2xl shadow-md p-6">
+        <h2 class="text-2xl font-bold text-green-900 mb-2">Send Us a Message</h2>
+        <p class="text-gray-600 text-sm mb-6">
+          Have a question about our doctors, departments, or services? Fill out the form below.
+        </p>
+
+        <form class="space-y-4">
+          <div>
+            <label for="name" class="font-semibold text-sm block mb-1">Full Name</label>
+            <input id="name" type="text" placeholder="Enter your full name"
+              class="w-full border border-green-300 rounded-xl p-3 bg-white text-green-950">
+          </div>
+
+          <div>
+            <label for="email" class="font-semibold text-sm block mb-1">Email Address</label>
+            <input id="email" type="email" placeholder="you@example.com"
+              class="w-full border border-green-300 rounded-xl p-3 bg-white text-green-950">
+          </div>
+
+          <div>
+            <label for="phone" class="font-semibold text-sm block mb-1">Phone Number</label>
+            <input id="phone" type="tel" placeholder="+220 000 0000"
+              class="w-full border border-green-300 rounded-xl p-3 bg-white text-green-950">
+          </div>
+
+          <div>
+            <label for="message" class="font-semibold text-sm block mb-1">Message</label>
+            <textarea id="message" rows="4" placeholder="How can we help you?"
+              class="w-full border border-green-300 rounded-xl p-3 bg-white text-green-950"></textarea>
+          </div>
+
+          <button type="submit" style="background-color: #15803d; color: #ffffff;"
+            class="w-full bg-green-700 text-white text-sm font-bold tracking-wide py-3 rounded-xl shadow-sm hover:bg-green-800 cursor-pointer">
+            Send Message
+          </button>
+        </form>
+      </div>
+
+      <!-- RIGHT: VISITING HOURS & QUICK SUPPORT -->
+      <div class="space-y-6">
+
+        <div class="bg-white rounded-2xl shadow-md p-6">
+          <h2 class="text-2xl font-bold text-green-900 mb-4">Visiting Hours</h2>
+
+          <div class="space-y-3 text-sm text-gray-600">
+            <div class="flex justify-between border-b border-stone-100 pb-2">
+              <span class="font-semibold text-green-950">Outpatient Clinics</span>
+              <span>8:00 AM – 8:00 PM</span>
+            </div>
+            <div class="flex justify-between border-b border-stone-100 pb-2">
+              <span class="font-semibold text-green-950">General Ward Visits</span>
+              <span>11:00 AM – 1:00 PM &amp; 4:00 PM – 7:00 PM</span>
+            </div>
+            <div class="flex justify-between border-b border-stone-100 pb-2">
+              <span class="font-semibold text-green-950">Laboratory &amp; Pharmacy</span>
+              <span>Open 24/7</span>
+            </div>
+            <div class="flex justify-between">
+              <span class="font-semibold text-green-950">Emergency Unit</span>
+              <span class="text-green-700 font-semibold">Open 24/7</span>
+            </div>
+          </div>
+        </div>
+
+        <div style="background-color: #14532d; color: #ffffff;"
+          class="bg-green-900 text-white rounded-2xl shadow-md p-6">
+          <h3 class="text-xl font-bold mb-2">Need Urgent Medical Care?</h3>
+          <p class="text-green-100 text-sm leading-6 mb-4">
+            Our emergency department and ambulance team in Kotu are on standby 24 hours a day.
+          </p>
+          <a href="#booking-form" style="background-color: #ffffff; color: #14532d;"
+            class="inline-block bg-white text-green-950 text-sm font-bold tracking-wide px-5 py-3 rounded-xl shadow-sm hover:bg-green-50">
+            Book an Appointment
+          </a>
+        </div>
+
+      </div>
+
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer style="background-color: #052e16; color: #bbf7d0;"
+    class="bg-green-950 text-green-200 text-sm py-6 text-center mt-10">
+    <p>&copy; 2026 CarePlus Medical Center. All rights reserved.</p>
+  </footer>
+
+</body>
+
+</html>
